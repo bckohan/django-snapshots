@@ -99,7 +99,7 @@ docs = [
 ]
 psycopg2      = ["psycopg2>=2.9.10"]
 psycopg3      = ["psycopg"]
-mysqlclient14 = ["mysqlclient==1.4.3"]
+mysqlclient14 = ["mysqlclient==2.3.2"]
 mysqlclient2x = ["mysqlclient>=2.2.8"]
 oracledb      = ["oracledb>=2.3.0"]
 dj52          = ["Django>=5.2,<6.0"]
